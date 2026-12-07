@@ -14,7 +14,7 @@ permissions:
   security-events: write
 
 env:
-  STUDENT_INITIALS: AB
+  STUDENT_INITIALS: KC
 
 jobs:
   analyze:
